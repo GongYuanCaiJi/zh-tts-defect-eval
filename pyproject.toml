@@ -1,0 +1,14 @@
+[project]
+name = "zh-tts-defect-eval"
+version = "0.1.0"
+description = "Measure unfixable defects in Mandarin TTS output (roughness, voice drift, collapse) with a multi-axis ruler, plus post-processing."
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy", "scipy", "soundfile"]   # post/ only; ffmpeg must be on PATH
+
+[project.optional-dependencies]
+ruler = ["torch", "transformers", "librosa", "mosqito", "praat-parselmouth", "opencc", "qwen-asr", "funasr", "faster-whisper", "onnxruntime", "voxcpm==2.0.3"]
+
+[tool.ruff]
+# Kept identical to the measured versions; lint fixes would change what is measured.
+extend-exclude = ["ruler", "post"]

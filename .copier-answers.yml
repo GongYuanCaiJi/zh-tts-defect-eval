@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier; do not edit manually.
+_commit: v0.7.0
+_src_path: gh:GongYuanCaiJi/repo-template
+copyright_year: '2026'
+extra_required_checks: []
+language: python
+project_name: zh-tts-defect-eval
+run_tests: true
+runner: ubuntu-latest

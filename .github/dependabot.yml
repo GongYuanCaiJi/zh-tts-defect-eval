@@ -7,17 +7,3 @@ updates:
     groups:
       actions:
         patterns: ["*"]
-  - package-ecosystem: pre-commit
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      pre-commit:
-        patterns: ["*"]
-  - package-ecosystem: uv
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      python:
-        patterns: ["*"]
